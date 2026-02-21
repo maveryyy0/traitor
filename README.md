@@ -64,3 +64,4 @@ If the machine you're attempting privesc on cannot reach GitHub to download the 
 Третье изменение после слияния в branch1
 Изменение из НОВОГО клона - раз
 Изменение из НОВОГО клона - два
+Изменение из НОВОГО клона - три
